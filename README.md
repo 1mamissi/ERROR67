@@ -2,6 +2,7 @@
 
 一个离线运行的模拟恐怖（analog horror）游戏：2004 年的冬夜，一台无人认领的旧电脑，一份不该被恢复的记录。
 
+- **代码开源**：本作本体代码与 Android 封装采用 [WTFPL v2](LICENSE)。嵌入的影像/视频素材版权归原权利人，**不随代码开源**。
 - 浏览器试玩：<https://1mamissi.github.io/ERROR67/>
 - Android 安装包：见 [Releases](https://github.com/1mamissi/ERROR67/releases)
 - 游戏源文件：[`assets/index.html`](assets/index.html)（单文件 HTML/CSS/JS，不需要构建）
@@ -37,4 +38,6 @@ python3 tools/make_icons.py
 
 ## 许可
 
-[WTFPL v2](LICENSE) —— 你他妈想干嘛就干嘛。
+**本体代码、HTML/CSS/JS 与 Android 封装：WTFPL v2**（[LICENSE](LICENSE)）——你他妈想干嘛就干嘛。
+
+**影像/视频素材不在开源范围内**：游戏内嵌入的彩蛋视频及影像素材版权归原权利人，不适用 WTFPL v2。游戏结尾字幕也写明了「本体代码 WTFPL v2 / 视频版权归原权利人」。
