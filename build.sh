@@ -8,7 +8,7 @@ ANDROID_JAR="${ANDROID_JAR:-$WORKSPACE/.android-build/android-35/android.jar}"
 LINK_JAR="${LINK_JAR:-/usr/lib/android-sdk/platforms/android-23/android.jar}"
 BUILD="$ROOT/build"
 DIST="$ROOT/dist"
-APK_NAME="ERROR67-Speed-R4.apk"
+APK_NAME="ERROR67-Fusion-R2.apk"
 
 for tool in aapt2 javac keytool zipalign apksigner; do
     command -v "$tool" >/dev/null || { echo "Missing: $tool"; exit 1; }

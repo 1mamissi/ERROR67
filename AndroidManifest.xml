@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.sidblack.error67"
-    android:versionCode="1"
-    android:versionName="R4">
+    android:versionCode="2"
+    android:versionName="Fusion R2">
 
     <uses-sdk
         android:minSdkVersion="23"

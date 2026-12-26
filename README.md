@@ -1,4 +1,4 @@
-# ERROR 67 · 无人认领的电脑
+# ERROR 67 · 无人认领的电脑 · 余电
 
 一个离线运行的模拟恐怖（analog horror）游戏：2004 年的冬夜，一台无人认领的旧电脑，一份不该被恢复的记录。
 
@@ -6,7 +6,7 @@
 - 浏览器试玩：<https://1mamissi.github.io/ERROR67/>
 - Android 安装包：见 [Releases](https://github.com/1mamissi/ERROR67/releases)
 - 游戏源文件：[`assets/index.html`](assets/index.html)（单文件 HTML/CSS/JS，不需要构建）
-- 版本：**Speed R4**
+- 版本：**Fusion R2 / 余电**
 
 ## 内容
 
@@ -19,7 +19,7 @@
 
 - 包名：`com.sidblack.error67`
 - 应用名：ERROR 67
-- 版本：R4（versionCode 1）
+- 版本：Fusion R2（versionCode 2）
 - 最低 Android：6.0（API 23）
 - 目标 Android：14（API 34）
 - **强制横屏**：`android:screenOrientation="sensorLandscape"`
@@ -33,7 +33,7 @@ python3 tools/make_icons.py
 ./build.sh
 ```
 
-产物在 `dist/ERROR67-Speed-R4.apk`。构建脚本用 `aapt2`、`javac`、`d8`、`zipalign`、`apksigner` 手动打包，不依赖 Gradle。  
+产物在 `dist/ERROR67-Fusion-R2.apk`。构建脚本用 `aapt2`、`javac`、`d8`、`zipalign`、`apksigner` 手动打包，不依赖 Gradle。  
 `keystore/` 不提交到仓库；脚本在没有私钥时会生成一个本地测试签名，正式发布请使用你自己的 keystore。
 
 ## 许可
